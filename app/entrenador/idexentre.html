@@ -1,0 +1,156 @@
+
+<!doctype html>
+<html lang="es" data-bs-theme="light">
+<head>
+    <title>Panel de Entrenador | Gimnasio</title>
+    <!-- Codificación y diseño adaptable a móviles -->
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <!-- Bootstrap CSS v5.3.8 -->
+    <link
+        href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+        rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+        crossorigin="anonymous"
+    />
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+</head>
+
+<body style="background-color: rgb(253, 235, 235);">
+    <header>
+        <!-- Barra de navegación superior -->
+        <nav class="navbar navbar-expand-sm navbar-dark bg-dark">
+            <div class="container">
+                <a class="navbar-brand fw-bold" href="../../clase1.html">Gimnasio · Entrenador</a>
+                <button
+                    class="navbar-toggler"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#navEntrenador"
+                    aria-controls="navEntrenador"
+                    aria-expanded="false"
+                    aria-label="Alternar navegación"
+                >
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navEntrenador">
+                    <ul class="navbar-nav me-auto mb-2 mb-sm-0">
+                        <li class="nav-item">
+                            <a class="nav-link active" aria-current="page" href="#">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#afiliados">Afiliados</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#ingresos">Ingresos</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#gastos">Gastos</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="../adm/facturacin.php">Facturación</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main class="container py-5">
+        <!-- Encabezado del panel de entrenador -->
+        <div class="d-flex flex-column flex-md-row align-items-center justify-content-between bg-white p-4 rounded-4 shadow-sm mb-4 gap-3">
+            <div class="d-flex align-items-center gap-3">
+                <img
+                    src="../../img/servicio1.jpg"
+                    alt="Entrenamiento del club"
+                    class="rounded-3 object-fit-cover"
+                    style="width: 72px; height: 72px;"
+                >
+                <div>
+                    <span class="badge bg-danger mb-1">Área de Entrenador</span>
+                    <h1 class="h3 fw-bold mb-1">Panel de Entrenamiento y Clases</h1>
+                    <p class="text-muted mb-0">Organiza sesiones, revisa afiliados y consulta el seguimiento del área.</p>
+                </div>
+            </div>
+            <a href="../../clase1.html" class="btn btn-outline-dark">
+                <i class="bi bi-arrow-left"></i> Volver al inicio
+            </a>
+        </div>
+
+        <!-- Tarjetas de gestión para el entrenador -->
+        <div class="row row-cols-1 row-cols-md-2 row-cols-lg-4 g-4">
+            <div class="col" id="afiliados">
+                <div class="card h-100 shadow-sm border-0">
+                    <div class="card-body">
+                        <h5 class="card-title fw-bold">
+                            <i class="bi bi-people-fill text-danger me-1"></i> Afiliados
+                        </h5>
+                        <p class="card-text text-muted small">
+                            Consulta los socios asignados a tus clases dirigidas o entrenamientos personalizados.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col" id="ingresos">
+                <div class="card h-100 shadow-sm border-0">
+                    <div class="card-body">
+                        <h5 class="card-title fw-bold">
+                            <i class="bi bi-graph-up-arrow text-success me-1"></i> Ingresos
+                        </h5>
+                        <p class="card-text text-muted small">
+                            Espacio para el registro y resumen de ingresos vinculados a sesiones y servicios.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col" id="gastos">
+                <div class="card h-100 shadow-sm border-0">
+                    <div class="card-body">
+                        <h5 class="card-title fw-bold">
+                            <i class="bi bi-wallet2 text-warning me-1"></i> Gastos
+                        </h5>
+                        <p class="card-text text-muted small">
+                            Control de materiales, equipamiento o gastos operativos del área de entrenamiento.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col">
+                <div class="card h-100 shadow-sm border-0">
+                    <div class="card-body d-flex flex-column justify-content-between">
+                        <div>
+                            <h5 class="card-title fw-bold">
+                                <i class="bi bi-receipt text-primary me-1"></i> Facturación
+                            </h5>
+                            <p class="card-text text-muted small">
+                                Accede al módulo de facturación y recibos del gimnasio.
+                            </p>
+                        </div>
+                        <a href="../adm/facturacin.php" class="btn btn-primary btn-sm mt-3">
+                            Ir a facturación
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="bg-white border-top py-3 mt-5">
+        <div class="container text-center text-muted small">
+            Panel de Entrenador — Proyecto Gimnasio
+        </div>
+    </footer>
+
+    <!-- Bootstrap JavaScript Bundle (incluye Popper) -->
+    <script
+        src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"
+    ></script>
+</body>
+</html>
